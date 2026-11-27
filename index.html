@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>タウンライフ MA｜AIワークスペース</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='white'/%3E%3Cpath d='M6 14 L16 6 L26 14 V26 H6Z' fill='none' stroke='%231a1a1a' stroke-width='1.6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="#/home">
+        <span class="mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.6"><path d="M4 11.5 12 5l8 6.5V20H4Z"/></svg>
+        </span>
+        <span>
+          <strong>タウンライフ</strong>
+          <em>MA ワークスペース</em>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主メニュー">
+        <div class="label">営業</div>
+        <a href="#/home" data-nav="home">ホーム</a>
+        <a href="#/leads" data-nav="leads">見込み客</a>
+        <a href="#/plan" data-nav="plan">間取り提案</a>
+        <a href="#/scenario" data-nav="scenario">成約シナリオ</a>
+        <a href="#/estimate" data-nav="estimate">見積・積算</a>
+        <div class="label">基盤</div>
+        <a href="#/knowledge" data-nav="knowledge">ナレッジ</a>
+        <a href="#/connect" data-nav="connect">連携設定</a>
+      </nav>
+      <div class="sidefoot">
+        <p>既存のLLMと連携</p>
+        <p>言語モデルの新規開発は含みません</p>
+      </div>
+    </aside>
+    <main id="main"></main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script src="js/data.js"></script>
+  <script src="js/plans.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
